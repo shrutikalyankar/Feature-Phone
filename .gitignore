@@ -1,1 +1,24 @@
 docs/
+
+gecko_sdk_4.3.2/
+GNU ARM v12.2.1 - Debug/
+.pdm/
+.settings/
+autogen/
+__pycache__/
+*.pyc
+
+.cproject
+.project
+.projectlinkstore
+*.pintool
+*.slcp
+*.slps
+.settings/
+.pdm/
+.vscode/
+config/
+autogen/
+gecko_sdk_4.3.2/
+GNU ARM v12.2.1 - Debug/
+__pycache__/
