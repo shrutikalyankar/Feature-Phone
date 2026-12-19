@@ -151,7 +151,7 @@ Commands: PUT, LIST, DELETE, INFO, ABORT, FORMAT. Full description in `xfer.h`.
    apply `gatt_configuration.btconf`; IADC; Power Manager. Sleep clock: precision LFRCO, 500 ppm (no 32 kHz crystal on the board).
 3. Build, flash over J-Link, open the RTT viewer for the log (`[ble] advertising as Desk Phone XXXX`).
 4. Load the PC tools: `pip install bleak`, then `python tools/ble_upload.py scan | format | put contacts.csv | list`.
-5. Smartphone: host `index.html` over https (for example GitHub Pages) and open it in Chrome (Android) or Bluefy (iPhone).
+5. Smartphone web app: hosted on GitHub Pages at https://github.com/shrutikalyankar/deskphone (open in Chrome on Android or Bluefy on iPhone to send contacts and wallpapers to the phone over Bluetooth).
 
 <!-- ## Measured results
 *(fill in with your measurements: always give units and test conditions)*
