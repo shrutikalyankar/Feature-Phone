@@ -8,7 +8,7 @@ charged by a solar panel, built around a Silicon Labs EFR32BG24 (Cortex-M33) low
 
 ## Video
 
-**Demo video (max 15 min):** <!-- paste the link here -->  `https://drive.google.com/file/d/1mFVxdIcLJdBvcud3H8-IUFp4rqTaVwJa/view?usp=drive_link`
+**Demo video (max 15 min):** [Watch the demo here](https://drive.google.com/file/d/1mFVxdIcLJdBvcud3H8-IUFp4rqTaVwJa/view?usp=drive_link)
 
 What the video shows: 
 - [ ] Keypad and display: dial screen, call screen, messages, settings
@@ -151,7 +151,7 @@ Commands: PUT, LIST, DELETE, INFO, ABORT, FORMAT. Full description in `xfer.h`.
    apply `gatt_configuration.btconf`; IADC; Power Manager. Sleep clock: precision LFRCO, 500 ppm (no 32 kHz crystal on the board).
 3. Build, flash over J-Link, open the RTT viewer for the log (`[ble] advertising as Desk Phone XXXX`).
 4. Load the PC tools: `pip install bleak`, then `python tools/ble_upload.py scan | format | put contacts.csv | list`.
-5. Smartphone web app: hosted on GitHub Pages at https://github.com/shrutikalyankar/deskphone (open in Chrome on Android or Bluefy on iPhone to send contacts and wallpapers to the phone over Bluetooth).
+5. Smartphone web app: hosted on GitHub Pages at https://shrutikalyankar.github.io/deskphone/ (open in Chrome on Android or Bluefy on iPhone to send contacts and wallpapers to the phone over Bluetooth).
 
 <!-- ## Measured results
 *(fill in with your measurements: always give units and test conditions)*
@@ -164,7 +164,14 @@ Commands: PUT, LIST, DELETE, INFO, ABORT, FORMAT. Full description in `xfer.h`.
 | Estimated runtime on battery | _TBD_ | _battery capacity, usage assumptions_ | -->
 
 ## Repository contents
-`firmware/` Studio project sources · `tools/` PC upload tool and wallpaper converter · `phone_app/index.html` smartphone web app · `docs/` hardware files
+
+- `firmware/feature_phone/` firmware sources: `src/` (app, drivers, modem, ble, ui, bringup), `include/` and `config/btconf/`
+- `firmware/legacy/` earlier bring-up code from the first weeks
+- `tools/` PC Bluetooth upload tool and wallpaper converter
+- `phone_app/index.html` smartphone web app for sending contacts and wallpapers
+- `hardware/` schematic and PCB files
+- `docs/` reports and diagrams
+- `tests/` PC tests
 
 ## Known limits
 - The Bluetooth link has no pairing or encryption; turn Bluetooth off in Settings when not transferring.
