@@ -74,7 +74,7 @@ flowchart LR
 
 ## PCB
 
-| <img src="images/PCB.jpg" width="400" alt="PCB with most parts soldered"> | <img src="images/PCB_LCD" width="400" alt="PCB with the LCD connected"> |
+<img src="images/PCB.jpg" width="400" alt="PCB with most parts soldered"> 
 
 *Custom 2-layer board with the EFR32BG24 MCU, SIM7600 modem, BT815 display controller, SD NAND and charger.*
 
