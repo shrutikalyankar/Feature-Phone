@@ -8,13 +8,21 @@ charged by a solar panel, built around a Silicon Labs EFR32BG24 (Cortex-M33) low
 
 ## Video
 
-**Demo video (max 15 min):** [Watch the demo here](https://drive.google.com/file/d/1mFVxdIcLJdBvcud3H8-IUFp4rqTaVwJa/view?usp=drive_link)
+**Demo video:** [Watch the demo here](https://drive.google.com/file/d/1mFVxdIcLJdBvcud3H8-IUFp4rqTaVwJa/view?usp=drive_link)
 
 What the video shows: 
 - [ ] Keypad and display: dial screen, call screen, messages, settings
 - [ ] Cellular call / SMS through the SIM7600 modem
 - [ ] Bluetooth LE transfer of contacts and wallpaper from a smartphone
 - [ ] Solar charging and measured power numbers
+
+## Final product
+
+<p align="center">
+  <img src="images/Final_Product.jpg" width="700" alt="Assembled Cellular Desk Phone with Solar prototype">
+</p>
+
+*The assembled desk phone: 5" display, keypad, LTE modem and solar-charged battery.*
 
 ## Why this phone (unique features)
 
@@ -63,6 +71,12 @@ flowchart LR
   REG --> MODEM
   REG --> BT815
 ```
+
+## PCB
+
+| <img src="images/PCB.jpg" width="400" alt="PCB with most parts soldered"> | <img src="images/PCB_LCD" width="400" alt="PCB with the LCD connected"> |
+
+*Custom 2-layer board with the EFR32BG24 MCU, SIM7600 modem, BT815 display controller, SD NAND and charger.*
 
 Key interfaces
 
